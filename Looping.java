@@ -24,24 +24,24 @@ public class Looping {
             return;
         }
         long n = 1, s, r, k;
-        boolean kandidat;
+        boolean Kandidat;
         while (n <= obergrenze) {
             k = n;
-            kandidat = false; 
+            Kandidat = false; 
             while (true) {
                 r = reverse(k);
                 if (k > Long.MAX_VALUE - r) {
-                    kandidat = true;
+                    Kandidat = true;
                     break;
                 }
                 s = k + r;
                 if (isPalindrome(s)) {
-                    kandidat = false;
+                    Kandidat = false;
                     break;
                 }
                 k = s;
             }
-            if (kandidat) {
+            if (Kandidat) {
                 System.out.println(n);
             }
             n++;
